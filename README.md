@@ -464,6 +464,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **29.11.26:** - Container attach's WebSocket form (`/containers/{id}/attach/ws`) now needs `POST=1`, like its `POST` form.
 * **05.10.26:** - Add `TIMEOUT_CLIENT` & `TIMEOUT_SERVER` options.
 * **18.08.26:** - Add `ALLOW_ARCHIVE`, `ALLOW_CHANGES`, `ALLOW_EXPORT`, `ALLOW_LOGS`, `ALLOW_TOP` options.
 * **15.06.26:** - Rebase to Alpine 3.24.
